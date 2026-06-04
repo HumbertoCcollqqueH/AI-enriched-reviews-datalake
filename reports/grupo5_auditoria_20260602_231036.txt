@@ -1,0 +1,114 @@
+GRUPO 5 - AUDITORIA COMPLETA
+Proyecto: F:\Upeu-2026\Mineria de datos\Docerk\data_engineering_course_lab2-main
+Fecha: 2026-06-02T23:10:36
+
+PASS=65 WARN=4 FAIL=1 MISSING=23 INFO=10
+
+[INFO] Contexto :: PowerShell <- 7.6.2
+[INFO] Contexto :: Sistema <- Microsoft Windows 10.0.19045
+[INFO] Contexto :: ProjectRoot <- F:\Upeu-2026\Mineria de datos\Docerk\data_engineering_course_lab2-main
+[INFO] Contexto :: Archivos analizados <- 88
+[PASS] Estructura base :: README.md
+[PASS] Estructura base :: README.es.md
+[PASS] Estructura base :: min_io/docker-compose.yml
+[PASS] Estructura base :: recommendation_api/app/main.py
+[PASS] Estructura base :: stream_processor/app/processor.py
+[PASS] Estructura base :: event_producer/app/main.py
+[PASS] Estructura base :: docs/system-design.svg
+[MISSING] Grupo 5 esperado :: reviews_api/app/main.py
+[MISSING] Grupo 5 esperado :: reviews_api/Dockerfile
+[MISSING] Grupo 5 esperado :: reviews_api/docker-compose.yml
+[MISSING] Grupo 5 esperado :: reviews_api/requirements.txt
+[MISSING] Grupo 5 esperado :: jobs/enrich_reviews.py
+[MISSING] Grupo 5 esperado :: jobs/generate_reviews.py
+[MISSING] Grupo 5 esperado :: jobs/upload_raw_reviews.py
+[MISSING] Grupo 5 esperado :: data/sample_reviews.jsonl
+[MISSING] Grupo 5 esperado :: .env.example
+[INFO] Estructura :: Archivos docker-compose encontrados <- 8
+[INFO] Dataset local :: Archivo candidato <- grupo5-project\data\reviews\enriched_reviews.json -> 50 registros
+[INFO] Dataset local :: Archivo candidato <- grupo5-project\data\reviews\reviews.json -> 50 registros
+[PASS] Dataset local :: Minimo de 50 reviews <- 100 registros detectados en archivos locales
+[PASS] Codigo Grupo 5 :: Senales de implementacion en codigo/datos
+[INFO] Documentacion :: Senales de reviews en documentos
+[INFO] Python :: Archivos .py encontrados <- 12
+[PASS] Python syntax :: enrichment\enrich_reviews.py
+[PASS] Python syntax :: etl\run_etl.py
+[PASS] Python syntax :: event_producer\app\__init__.py
+[PASS] Python syntax :: event_producer\app\main.py
+[PASS] Python syntax :: grupo5-project\data\reviews\generate_reviews.py
+[PASS] Python syntax :: grupo5-project\enrichment\enrich_reviews.py
+[PASS] Python syntax :: grupo5-project\scritps\upload_to_minio.py
+[PASS] Python syntax :: recommendation_api\app\__init__.py
+[PASS] Python syntax :: recommendation_api\app\main.py
+[PASS] Python syntax :: stream_processor\app\__init__.py
+[PASS] Python syntax :: stream_processor\app\processor.py
+[PASS] Python syntax :: vector_db\loader\load_embeddings.py
+[PASS] MinIO :: Health live <- HTTP 200
+[PASS] MinIO :: Consola web <- HTTP 200
+[WARN] MinIO :: Listar buckets con mc <- mc: <ERROR> `sh` is not a recognized command. Get help using `--help` flag.
+
+
+Did you mean one of these?
+        `share` 
+[INFO] MinIO :: Sugerencia <- verifica que exista la red Docker 'lab-2-minio_default' y que MinIO este activo
+[PASS] Docker :: Docker CLI <- C:\Program Files\Docker\Docker\resources\bin\docker.exe
+[PASS] Docker :: Docker Engine <- v28.3.3
+[PASS] Contenedores base :: Contenedor activo: classicmodels-lab2-mysql
+[PASS] Contenedores base :: Contenedor activo: lab2-minio
+[PASS] Contenedores base :: Contenedor activo: lab2-vector-db
+[PASS] Contenedores base :: Contenedor activo: lab2-recommendation-api
+[PASS] Contenedores base :: Contenedor activo: lab2-redpanda
+[PASS] Contenedores base :: Contenedor activo: lab2-event-producer
+[PASS] Contenedores base :: Contenedor activo: lab2-stream-processor
+[PASS] Init containers :: Init container OK: lab2-minio-create-buckets <- exitCode=0
+[PASS] Init containers :: Init container OK: lab2-redpanda-create-topics <- exitCode=0
+[PASS] Init containers :: Init container OK: lab2-vector-db-loader <- exitCode=0
+[MISSING] Contenedores Grupo 5 :: Contenedor opcional/no creado: grupo5-reviews-api <- Error: No such object: grupo5-reviews-api
+[MISSING] Contenedores Grupo 5 :: Contenedor opcional/no creado: lab2-reviews-api <- Error: No such object: lab2-reviews-api
+[MISSING] Contenedores Grupo 5 :: Contenedor opcional/no creado: reviews-api <- Error: No such object: reviews-api
+[MISSING] Contenedores Grupo 5 :: Contenedor opcional/no creado: grupo5-enrich-reviews <- Error: No such object: grupo5-enrich-reviews
+[PASS] MySQL :: mysqladmin ping <- mysqladmin: [Warning] Using a password on the command line interface can be insecure.
+mysqld is alive
+[PASS] Redpanda :: Topic user-activity
+[PASS] Recommendation API :: GET /health <- HTTP 200
+[PASS] Recommendation API :: GET /health contiene campo 'status'
+[PASS] Recommendation API :: GET /docs <- HTTP 200
+[PASS] Event Producer :: GET /health <- HTTP 200
+[PASS] Event Producer :: GET /health contiene campo 'status'
+[MISSING] Reviews API :: GET /health <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /docs <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/product/S18_3029 <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/sentiment/positive <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/sentiment/negative <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/sentiment/mixed <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/topics <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[MISSING] Reviews API :: GET /reviews/summary/rev-001 <- No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)
+[PASS] Contrato raw :: Campo review_id
+[PASS] Contrato raw :: Campo product_code
+[PASS] Contrato raw :: Campo customer_id
+[PASS] Contrato raw :: Campo rating
+[PASS] Contrato raw :: Campo review_text
+[PASS] Contrato raw :: Campo event_time
+[PASS] Contrato enriched :: Campo review_id
+[PASS] Contrato enriched :: Campo product_code
+[PASS] Contrato enriched :: Campo sentiment
+[PASS] Contrato enriched :: Campo main_topic
+[PASS] Contrato enriched :: Campo summary
+[PASS] Contrato enriched :: Campo urgency
+[PASS] Contrato API :: Campo product_code
+[PASS] Contrato API :: Campo review_count
+[PASS] Contrato API :: Campo sentiment_breakdown
+[PASS] Contrato API :: Campo top_topics
+[PASS] Contratos :: Modelos Pydantic / tipos
+[PASS] IA :: Codigo que referencia API externa de IA
+[PASS] IA :: Campos de enriquecimiento en implementacion
+[PASS] Auditoria IA :: Campos auditables
+[MISSING] Seguridad :: .env.example <- debe documentar variables sin exponer secretos reales
+[PASS] Seguridad :: .gitignore protege .env
+[FAIL] Seguridad :: Posibles API keys hardcodeadas
+[WARN] Seguridad :: Credenciales locales de laboratorio
+[WARN] README :: README.es.md menciona parcialmente Grupo 5 <- score=2/10
+[WARN] README :: README.md menciona parcialmente Grupo 5 <- score=2/10
+[PASS] Diagrama :: Archivos de diseno encontrados <- docs\system-design.svg, docs\icons\apachespark.svg, docs\icons\fastapi.svg, docs\icons\minio.svg, docs\icons\mysql.svg, docs\icons\postgresql.svg, docs\icons\python.svg, docs\icons\pytorch.svg, docs\icons\redpanda-mark.svg, docs\icons\redpanda.svg
+[MISSING] Presentacion :: Presentacion corta de tradeoffs <- no encontre ppt/pdf/slides
+[PASS] Resultado final :: Evidencia de salida final

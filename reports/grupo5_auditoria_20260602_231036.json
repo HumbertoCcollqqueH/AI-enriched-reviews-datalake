@@ -1,0 +1,734 @@
+{
+  "project_root": "F:\\Upeu-2026\\Mineria de datos\\Docerk\\data_engineering_course_lab2-main",
+  "generated_at": "2026-06-02T23:10:36",
+  "counters": {
+    "pass": 65,
+    "warn": 4,
+    "fail": 1,
+    "missing": 23,
+    "info": 10
+  },
+  "results": [
+    {
+      "status": "INFO",
+      "area": "Contexto",
+      "name": "PowerShell",
+      "detail": "7.6.2",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Contexto",
+      "name": "Sistema",
+      "detail": "Microsoft Windows 10.0.19045",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Contexto",
+      "name": "ProjectRoot",
+      "detail": "F:\\Upeu-2026\\Mineria de datos\\Docerk\\data_engineering_course_lab2-main",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Contexto",
+      "name": "Archivos analizados",
+      "detail": "88",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "README.md",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "README.es.md",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "min_io/docker-compose.yml",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "recommendation_api/app/main.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "stream_processor/app/processor.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "event_producer/app/main.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Estructura base",
+      "name": "docs/system-design.svg",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "reviews_api/app/main.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "reviews_api/Dockerfile",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "reviews_api/docker-compose.yml",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "reviews_api/requirements.txt",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "jobs/enrich_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "jobs/generate_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "jobs/upload_raw_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": "data/sample_reviews.jsonl",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Grupo 5 esperado",
+      "name": ".env.example",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Estructura",
+      "name": "Archivos docker-compose encontrados",
+      "detail": "8",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Dataset local",
+      "name": "Archivo candidato",
+      "detail": "grupo5-project\\data\\reviews\\enriched_reviews.json -> 50 registros",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Dataset local",
+      "name": "Archivo candidato",
+      "detail": "grupo5-project\\data\\reviews\\reviews.json -> 50 registros",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Dataset local",
+      "name": "Minimo de 50 reviews",
+      "detail": "100 registros detectados en archivos locales",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Codigo Grupo 5",
+      "name": "Senales de implementacion en codigo/datos",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Documentacion",
+      "name": "Senales de reviews en documentos",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "Python",
+      "name": "Archivos .py encontrados",
+      "detail": "12",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "enrichment\\enrich_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "etl\\run_etl.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "event_producer\\app\\__init__.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "event_producer\\app\\main.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "grupo5-project\\data\\reviews\\generate_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "grupo5-project\\enrichment\\enrich_reviews.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "grupo5-project\\scritps\\upload_to_minio.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "recommendation_api\\app\\__init__.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "recommendation_api\\app\\main.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "stream_processor\\app\\__init__.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "stream_processor\\app\\processor.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Python syntax",
+      "name": "vector_db\\loader\\load_embeddings.py",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "MinIO",
+      "name": "Health live",
+      "detail": "HTTP 200",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "MinIO",
+      "name": "Consola web",
+      "detail": "HTTP 200",
+      "evidence": ""
+    },
+    {
+      "status": "WARN",
+      "area": "MinIO",
+      "name": "Listar buckets con mc",
+      "detail": "mc: <ERROR> `sh` is not a recognized command. Get help using `--help` flag.\n\n\nDid you mean one of these?\n        `share` ",
+      "evidence": ""
+    },
+    {
+      "status": "INFO",
+      "area": "MinIO",
+      "name": "Sugerencia",
+      "detail": "verifica que exista la red Docker 'lab-2-minio_default' y que MinIO este activo",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Docker",
+      "name": "Docker CLI",
+      "detail": "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Docker",
+      "name": "Docker Engine",
+      "detail": "v28.3.3",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: classicmodels-lab2-mysql",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-minio",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-vector-db",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-recommendation-api",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-redpanda",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-event-producer",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contenedores base",
+      "name": "Contenedor activo: lab2-stream-processor",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Init containers",
+      "name": "Init container OK: lab2-minio-create-buckets",
+      "detail": "exitCode=0",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Init containers",
+      "name": "Init container OK: lab2-redpanda-create-topics",
+      "detail": "exitCode=0",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Init containers",
+      "name": "Init container OK: lab2-vector-db-loader",
+      "detail": "exitCode=0",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Contenedores Grupo 5",
+      "name": "Contenedor opcional/no creado: grupo5-reviews-api",
+      "detail": "Error: No such object: grupo5-reviews-api",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Contenedores Grupo 5",
+      "name": "Contenedor opcional/no creado: lab2-reviews-api",
+      "detail": "Error: No such object: lab2-reviews-api",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Contenedores Grupo 5",
+      "name": "Contenedor opcional/no creado: reviews-api",
+      "detail": "Error: No such object: reviews-api",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Contenedores Grupo 5",
+      "name": "Contenedor opcional/no creado: grupo5-enrich-reviews",
+      "detail": "Error: No such object: grupo5-enrich-reviews",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "MySQL",
+      "name": "mysqladmin ping",
+      "detail": "mysqladmin: [Warning] Using a password on the command line interface can be insecure.\nmysqld is alive",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Redpanda",
+      "name": "Topic user-activity",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Recommendation API",
+      "name": "GET /health",
+      "detail": "HTTP 200",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Recommendation API",
+      "name": "GET /health contiene campo 'status'",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Recommendation API",
+      "name": "GET /docs",
+      "detail": "HTTP 200",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Event Producer",
+      "name": "GET /health",
+      "detail": "HTTP 200",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Event Producer",
+      "name": "GET /health contiene campo 'status'",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /health",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /docs",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/product/S18_3029",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/sentiment/positive",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/sentiment/negative",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/sentiment/mixed",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/topics",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Reviews API",
+      "name": "GET /reviews/summary/rev-001",
+      "detail": "No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión. (localhost:8020)",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo review_id",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo product_code",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo customer_id",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo rating",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo review_text",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato raw",
+      "name": "Campo event_time",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo review_id",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo product_code",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo sentiment",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo main_topic",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo summary",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato enriched",
+      "name": "Campo urgency",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato API",
+      "name": "Campo product_code",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato API",
+      "name": "Campo review_count",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato API",
+      "name": "Campo sentiment_breakdown",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contrato API",
+      "name": "Campo top_topics",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Contratos",
+      "name": "Modelos Pydantic / tipos",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "IA",
+      "name": "Codigo que referencia API externa de IA",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "IA",
+      "name": "Campos de enriquecimiento en implementacion",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Auditoria IA",
+      "name": "Campos auditables",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Seguridad",
+      "name": ".env.example",
+      "detail": "debe documentar variables sin exponer secretos reales",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Seguridad",
+      "name": ".gitignore protege .env",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "FAIL",
+      "area": "Seguridad",
+      "name": "Posibles API keys hardcodeadas",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "WARN",
+      "area": "Seguridad",
+      "name": "Credenciales locales de laboratorio",
+      "detail": "",
+      "evidence": ""
+    },
+    {
+      "status": "WARN",
+      "area": "README",
+      "name": "README.es.md menciona parcialmente Grupo 5",
+      "detail": "score=2/10",
+      "evidence": ""
+    },
+    {
+      "status": "WARN",
+      "area": "README",
+      "name": "README.md menciona parcialmente Grupo 5",
+      "detail": "score=2/10",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Diagrama",
+      "name": "Archivos de diseno encontrados",
+      "detail": "docs\\system-design.svg, docs\\icons\\apachespark.svg, docs\\icons\\fastapi.svg, docs\\icons\\minio.svg, docs\\icons\\mysql.svg, docs\\icons\\postgresql.svg, docs\\icons\\python.svg, docs\\icons\\pytorch.svg, docs\\icons\\redpanda-mark.svg, docs\\icons\\redpanda.svg",
+      "evidence": ""
+    },
+    {
+      "status": "MISSING",
+      "area": "Presentacion",
+      "name": "Presentacion corta de tradeoffs",
+      "detail": "no encontre ppt/pdf/slides",
+      "evidence": ""
+    },
+    {
+      "status": "PASS",
+      "area": "Resultado final",
+      "name": "Evidencia de salida final",
+      "detail": "",
+      "evidence": ""
+    }
+  ]
+}
